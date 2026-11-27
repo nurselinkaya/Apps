@@ -1,4 +1,4 @@
-# 24 Days of Movement — PWA
+# Activity Challenge — PWA
 
 A mobile-friendly, installable Progressive Web App version of the Advent movement challenge.
 
@@ -28,4 +28,4 @@ The calendar uses six columns on wider screens, four columns on phones, and thre
 
 ## Updating the app
 
-When changing app files, increment `CACHE_NAME` in `sw.js` (for example, `movement-advent-v1.0.1`) so returning users receive the updated version after deployment.
+When changing app files, increment `CACHE_NAME` in `sw.js` (for example, `activity-challenge-v1.0.1`) so returning users receive the updated version after deployment.
