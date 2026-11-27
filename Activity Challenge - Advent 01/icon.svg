@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-<rect width="512" height="512" rx="112" fill="#651c32"/>
-<rect x="30" y="30" width="452" height="452" rx="92" fill="none" stroke="#d8b56a" stroke-width="8"/>
-<path d="M256 83v346M83 256h346M134 134l244 244M378 134L134 378" stroke="#d8b56a" stroke-width="8" opacity=".55"/>
-<text x="256" y="244" text-anchor="middle" font-family="Georgia,serif" font-size="142" fill="#fff8ef">24</text>
-<text x="256" y="322" text-anchor="middle" font-family="Arial,sans-serif" font-size="37" letter-spacing="9" fill="#f0d69a">MOVE</text>
-<path d="M160 372h192" stroke="#d8b56a" stroke-width="7" stroke-linecap="round"/>
-</svg>
