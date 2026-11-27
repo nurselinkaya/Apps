@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#873F4D"/><stop offset="1" stop-color="#4b1427"/></linearGradient><linearGradient id="gold" x2="0.9" y2="1"><stop stop-color="#fff0c8"/><stop offset=".48" stop-color="#e4bd70"/><stop offset="1" stop-color="#b98536"/></linearGradient></defs>
+<rect width="64" height="64" rx="13" fill="url(#bg)"/>
+<!-- bell body -->
+<path d="M32 13c-8 0-13 6-13 15v9c0 5-4 8-7 11h40c-3-3-7-6-7-11v-9c0-9-5-15-13-15Z" fill="url(#gold)" stroke="#fff0c8" stroke-width="1.5"/>
+<path d="M12 48h40" stroke="#fff0c8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="32" cy="52" r="3.5" fill="#e4bd70" stroke="#fff0c8" stroke-width="1"/>
+<!-- bow -->
+<path d="M30 11c-8-9-18-3-12 4 3 3 8 2 14 0 6 2 11 3 14 0 6-7-4-13-12-4l-2 2Z" fill="#f5e6d7" stroke="#d8b56a" stroke-width="1.3"/>
+<circle cx="32" cy="12" r="3" fill="#873F4D" stroke="#f5e6d7" stroke-width="1"/>
+<!-- dumbbell emblem -->
+<g stroke="#651c32" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M23 29h18M20 25v8M17 27v4M44 25v8M47 27v4"/></g>
+</svg>
