@@ -29,3 +29,7 @@ The calendar uses six columns on wider screens, four columns on phones, and thre
 ## Updating the app
 
 When changing app files, increment `CACHE_NAME` in `sw.js` (for example, `activity-challenge-v1.0.1`) so returning users receive the updated version after deployment.
+
+
+### Browser bookmark icon
+The root `favicon.ico` and 32px/48px PNG favicon files are included separately from the PWA install icons. If an old bookmark still shows the previous icon, remove and recreate the bookmark after the new GitHub Pages deployment; browsers may cache favicons.

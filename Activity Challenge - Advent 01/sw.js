@@ -1,11 +1,15 @@
-const CACHE_NAME = 'activity-challenge-v1.0.1';
+const CACHE_NAME = 'activity-challenge-v1.0.2';
 const APP_SHELL = [
   './',
   './index.html',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
-  './icons/icon-maskable-512.png'
+  './icons/icon-maskable-512.png',
+  './favicon.ico',
+  './icons/favicon-32.png',
+  './icons/favicon-48.png',
+  './icons/apple-touch-icon.png'
 ];
 
 self.addEventListener('install', event => {
